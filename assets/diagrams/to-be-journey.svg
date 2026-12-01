@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="280" viewBox="0 0 1100 280">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#134E4A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="280" fill="#F8FAFC"/>
+  <text x="40" y="42" font-family="Segoe UI, Arial" font-size="22" fill="#0F172A" font-weight="700">TO-BE Service Request Journey</text>
+  <g font-family="Segoe UI, Arial" font-size="13" fill="#fff">
+    <rect x="40" y="80" rx="12" width="150" height="70" fill="url(#g)"/>
+    <text x="115" y="112" text-anchor="middle">Portal</text>
+    <text x="115" y="132" text-anchor="middle" font-size="11">Validated intake</text>
+    <rect x="230" y="80" rx="12" width="150" height="70" fill="#0F766E"/>
+    <text x="305" y="112" text-anchor="middle">Classify</text>
+    <text x="305" y="132" text-anchor="middle" font-size="11">Routing rules</text>
+    <rect x="420" y="80" rx="12" width="150" height="70" fill="#0F766E"/>
+    <text x="495" y="112" text-anchor="middle">Approve</text>
+    <text x="495" y="132" text-anchor="middle" font-size="11">Policy workflow</text>
+    <rect x="610" y="80" rx="12" width="150" height="70" fill="#0F766E"/>
+    <text x="685" y="112" text-anchor="middle">Fulfil / SLA</text>
+    <text x="685" y="132" text-anchor="middle" font-size="11">Escalate on risk</text>
+    <rect x="800" y="80" rx="12" width="150" height="70" fill="#134E4A"/>
+    <text x="875" y="112" text-anchor="middle">Close + BI</text>
+    <text x="875" y="132" text-anchor="middle" font-size="11">Audit + notify</text>
+  </g>
+  <g stroke="#94A3B8" stroke-width="2" fill="none">
+    <path d="M190 115 H230"/><path d="M380 115 H420"/><path d="M570 115 H610"/><path d="M760 115 H800"/>
+  </g>
+  <rect x="40" y="190" rx="10" width="960" height="55" fill="#ECFDF5" stroke="#99F6E4"/>
+  <text x="60" y="223" font-family="Segoe UI, Arial" font-size="14" fill="#115E59">Exceptions: missing fields → requester · unknown category → triage · rejected approval → close with reason · failed provisioning → hold &amp; investigate</text>
+</svg>
