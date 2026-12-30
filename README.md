@@ -55,6 +55,12 @@ flowchart LR
 
 ---
 
+## Reviewer path
+
+For a technical BA walkthrough, start with the [requirements](03-requirements/README.md), trace to the [solution and interface design](05-solution-design/README.md), then review the [acceptance and release gates](06-testing/README.md).
+
+For a reproducible analytics demonstration, follow the [analytics guide](08-analytics/README.md) or run `python 08-analytics/run_analysis.py` from the repository root (Python 3; no third-party packages).
+
 ## Repository map
 
 | Folder | What you'll find |
